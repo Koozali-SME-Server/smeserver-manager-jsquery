@@ -20,7 +20,7 @@ Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
 * Mon Jan 29 2024 <brianr@koozali.org> 1.0-1.sme
-- Initial code - create RPM [SME:99999]
+- Initial code - create RPM [SME:12459]
 
 %prep
 
@@ -48,6 +48,34 @@ rm -rf %{name}-%{version}
 %preun
 
 %post
+if [ -f /usr/share/javascript/jquery/latest/jquery.min.js ]
+then
+    [ -d %{dir_mngr}/themes/default/public/js ] ||
+        mkdir %{dir_mngr}/themes/default/public/js
+    [ -h %{dir_mngr}/themes/default/public/js/jquery.min.js ] ||
+        ln -s /usr/share/javascript/jquery/latest/jquery.min.js %{dir_mngr}/themes/default/public/js/jquery.min.js
+    [ -h %{dir_mngr}/themes/default/public/js/jquery.min.map ] ||
+        ln -s /usr/share/javascript/jquery/latest/jquery.min.map %{dir_mngr}/themes/default/public/js/jquery.min.map
+ 
+    [ -h %{dir_mngr}/themes/default/public/js/datatables.min.js ] ||
+        ln -s /usr/share/javascript/datatables.min.js %{dir_mngr}/themes/default/public/js/datatables.min.js
+    [ -h %{dir_mngr}/themes/default/public/js/datatable.min.css ] ||
+        ln -s /usr/share/javascript/datatables.min.css %{dir_mngr}/themes/default/public/js/jquery.min.css
+ 
+    [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.min.js ] ||
+        ln -s /usr/share/javascript/jquery-ui/jquery-ui.min.js %{dir_mngr}/themes/default/public/js/jquery-ui.min.js
+    [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.min.css ] ||
+        ln -s /usr/share/javascript/jquery-ui/jquery-ui.min.css %{dir_mngr}/themes/default/public/js/jquery-ui.min.css
+    [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.theme.min.css ] ||
+        ln -s /usr/share/javascript/jquery-ui/jquery-ui.theme.min.css %{dir_mngr}/themes/default/public/js/jquery-ui.theme.min.css
+
+        
+        
+        
+        
+fi
+true
+
 
 %postun
 #uninstall
