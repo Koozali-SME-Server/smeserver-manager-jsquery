@@ -19,7 +19,7 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
-* Day MMMM DD YYYY <brianr@koozali.org> 1.0-1.sme
+* Mon Jan 29 2024 <brianr@koozali.org> 1.0-1.sme
 - Initial code - create RPM [SME:99999]
 
 %prep
