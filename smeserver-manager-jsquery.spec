@@ -15,6 +15,8 @@ BuildRequires: e-smith-devtools
 Requires: e-smith-release >= 10.0
 AutoReqProv: no
 
+%define dir_mngr /usr/share/smanager
+
 %description
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
@@ -59,18 +61,13 @@ then
  
     [ -h %{dir_mngr}/themes/default/public/js/datatables.min.js ] ||
         ln -s /usr/share/javascript/datatables.min.js %{dir_mngr}/themes/default/public/js/datatables.min.js
-    [ -h %{dir_mngr}/themes/default/public/js/datatable.min.css ] ||
-        ln -s /usr/share/javascript/datatables.min.css %{dir_mngr}/themes/default/public/js/jquery.min.css
+    [ -h %{dir_mngr}/themes/default/public/js/datatables.min.css ] ||
+        ln -s /usr/share/javascript/datatables.min.css %{dir_mngr}/themes/default/public/js/datatables.min.css
  
     [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.min.js ] ||
         ln -s /usr/share/javascript/jquery-ui/jquery-ui.min.js %{dir_mngr}/themes/default/public/js/jquery-ui.min.js
     [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.min.css ] ||
         ln -s /usr/share/javascript/jquery-ui/jquery-ui.min.css %{dir_mngr}/themes/default/public/js/jquery-ui.min.css
-    [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.theme.min.css ] ||
-        ln -s /usr/share/javascript/jquery-ui/jquery-ui.theme.min.css %{dir_mngr}/themes/default/public/js/jquery-ui.theme.min.css
-
-        
-        
         
         
 fi
