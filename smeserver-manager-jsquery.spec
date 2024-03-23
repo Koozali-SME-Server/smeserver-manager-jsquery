@@ -1,6 +1,6 @@
 %define name smeserver-manager-jsquery
 %define version 11.0.0
-%define release 1
+%define release 2
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
 Version: %{version}
@@ -11,8 +11,8 @@ Group: SMEserver/addon
 BuildRoot: %{_tmppath}/%{name}-buildroot
 Prefix: %{_prefix}
 BuildArchitectures: noarch
-BuildRequires: e-smith-devtools
-Requires: e-smith-release >= 10.0
+BuildRequires: smeserver-devtools
+Requires: smeserver-release >= 10.0
 AutoReqProv: no
 
 %define dir_mngr /usr/share/smanager
@@ -21,6 +21,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
+- Change Requires: e-smith- to Requires:smeserver-
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 
