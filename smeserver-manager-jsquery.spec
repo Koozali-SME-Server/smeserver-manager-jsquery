@@ -1,5 +1,5 @@
 %define name smeserver-manager-jsquery
-%define version 1.0
+%define version 11.0.0
 %define release 1
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
@@ -21,6 +21,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
+- Update Release and Version to base version and 1st release for SME11 [SME: 12518]
+
 * Mon Jan 29 2024 <brianr@koozali.org> 1.0-1.sme
 - Initial code - create RPM [SME:12459]
 
