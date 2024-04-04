@@ -1,6 +1,6 @@
 %define name smeserver-manager-jsquery
 %define version 11.0.0
-%define release 2
+%define release 3
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
 Version: %{version}
@@ -21,6 +21,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-3.sme
+- Set license file to GPL2.0  [SME: 12577]
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
 - Change Requires: e-smith- to Requires:smeserver-
 
