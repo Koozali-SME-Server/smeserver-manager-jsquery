@@ -1,6 +1,6 @@
 %define name smeserver-manager-jsquery
 %define version 11.0.0
-%define release 3
+%define release 4
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
 Version: %{version}
@@ -13,6 +13,7 @@ Prefix: %{_prefix}
 BuildArchitectures: noarch
 BuildRequires: smeserver-devtools
 Requires: smeserver-release >= 10.0
+Requires: smeserver-manager >= 11.0
 AutoReqProv: no
 
 %define dir_mngr /usr/share/smanager
@@ -21,6 +22,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Fri Apr 26 2024 Brian Read <brianr@koozali.org> 11.0.0-4.sme
+- Move link creation to createlinks, add REquires smeserver-manager [SME: 12539]
+
 * Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-3.sme
 - Set license file to GPL2.0  [SME: 12577]
 
@@ -59,28 +63,28 @@ rm -rf %{name}-%{version}
 %preun
 
 %post
-if [ -f /usr/share/javascript/jquery/latest/jquery.min.js ]
-then
-    [ -d %{dir_mngr}/themes/default/public/js ] ||
-        mkdir %{dir_mngr}/themes/default/public/js
-    [ -h %{dir_mngr}/themes/default/public/js/jquery.min.js ] ||
-        ln -s /usr/share/javascript/jquery/latest/jquery.min.js %{dir_mngr}/themes/default/public/js/jquery.min.js
-    [ -h %{dir_mngr}/themes/default/public/js/jquery.min.map ] ||
-        ln -s /usr/share/javascript/jquery/latest/jquery.min.map %{dir_mngr}/themes/default/public/js/jquery.min.map
- 
-    [ -h %{dir_mngr}/themes/default/public/js/datatables.min.js ] ||
-        ln -s /usr/share/javascript/datatables.min.js %{dir_mngr}/themes/default/public/js/datatables.min.js
-    [ -h %{dir_mngr}/themes/default/public/js/datatables.min.css ] ||
-        ln -s /usr/share/javascript/datatables.min.css %{dir_mngr}/themes/default/public/js/datatables.min.css
- 
-    [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.min.js ] ||
-        ln -s /usr/share/javascript/jquery-ui/jquery-ui.min.js %{dir_mngr}/themes/default/public/js/jquery-ui.min.js
-    [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.min.css ] ||
-        ln -s /usr/share/javascript/jquery-ui/jquery-ui.min.css %{dir_mngr}/themes/default/public/js/jquery-ui.min.css
-        
-        
-fi
-true
+#if [ -f /usr/share/javascript/jquery/latest/jquery.min.js ]
+#then
+#    [ -d %{dir_mngr}/themes/default/public/js ] ||
+#        mkdir %{dir_mngr}/themes/default/public/js
+#    [ -h %{dir_mngr}/themes/default/public/js/jquery.min.js ] ||
+#        ln -s /usr/share/javascript/jquery/latest/jquery.min.js %{dir_mngr}/themes/default/public/js/jquery.min.js
+#    [ -h %{dir_mngr}/themes/default/public/js/jquery.min.map ] ||
+#        ln -s /usr/share/javascript/jquery/latest/jquery.min.map %{dir_mngr}/themes/default/public/js/jquery.min.map
+# 
+#    [ -h %{dir_mngr}/themes/default/public/js/datatables.min.js ] ||
+#        ln -s /usr/share/javascript/datatables.min.js %{dir_mngr}/themes/default/public/js/datatables.min.js
+#    [ -h %{dir_mngr}/themes/default/public/js/datatables.min.css ] ||
+#        ln -s /usr/share/javascript/datatables.min.css %{dir_mngr}/themes/default/public/js/datatables.min.css
+# 
+#    [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.min.js ] ||
+#        ln -s /usr/share/javascript/jquery-ui/jquery-ui.min.js %{dir_mngr}/themes/default/public/js/jquery-ui.min.js
+#    [ -h %{dir_mngr}/themes/default/public/js/jquery-ui.min.css ] ||
+#        ln -s /usr/share/javascript/jquery-ui/jquery-ui.min.css %{dir_mngr}/themes/default/public/js/jquery-ui.min.css
+#        
+#        
+#fi
+#true
 
 
 %postun
