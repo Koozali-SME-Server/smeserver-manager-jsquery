@@ -13,11 +13,13 @@
 .dataTables_wrapper .dataTables_filter {
     float: right;
     text-align: right;
+    margin-bottom:2%
 }
 
 .dataTables_wrapper .dataTables_length {
     float: left;
     margin-right:2%;
+    margin-top:1.5%;
 }
 
 .dataTables_wrapper .dataTables_paginate {
@@ -31,5 +33,6 @@
 .dataTables_wrapper .dt-buttons {
     float: left;
     margin-right: 10px; /* Or any desired space between buttons and search */
+    margin-top:2%;
 }
 
