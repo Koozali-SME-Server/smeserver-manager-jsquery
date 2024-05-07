@@ -1,6 +1,6 @@
 %define name smeserver-manager-jsquery
 %define version 11.0.0
-%define release 5
+%define release 6
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
 Version: %{version}
@@ -22,6 +22,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Tue May 07 2024 Brian Read <brianr@koozali.org> 11.0.0-6.sme
+- Another try at margins around the table controls [SME: 12674]
+
 * Mon May 06 2024 Brian Read <brianr@koozali.org> 11.0.0-5.sme
 - Add some margin around table controls [SME: 12674]
 
