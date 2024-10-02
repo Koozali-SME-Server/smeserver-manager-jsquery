@@ -24,4 +24,6 @@ $(window).on('pageshow', function(){
 	$(".sme-remove-button").button({"icon": "ui-icon-trash"});
 	$(".sme-password-button").button({"icon": "ui-icon-refresh"});
 	$(".sme-lock-button").button({"icon": "ui-icon-key"});
+	$(".sme-email-button").button({"icon": "ui-icon-mail-closed"});
+	
  }

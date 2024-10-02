@@ -1,6 +1,6 @@
 %define name smeserver-manager-jsquery
 %define version 11.0.0
-%define release 6
+%define release 7
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
 Version: %{version}
@@ -22,6 +22,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Wed Oct 02 2024 Brian Read <brianr@koozali.org> 11.0.0-7.sme
+- Add in email icon for user accounts table [SME: 12751]
+
 * Tue May 07 2024 Brian Read <brianr@koozali.org> 11.0.0-6.sme
 - Another try at margins around the table controls [SME: 12674]
 
