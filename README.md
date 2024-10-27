@@ -6,7 +6,7 @@ SMEServer Koozali developed git repo for smeserver-manager-jsquery contrib
 <br />https://wiki.koozali.org/smeserver-manager-jsquery
 
 ## Bugzilla
-Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?component=smeserver-manager-jsquery&product=SME%20Contribs&query_format=advanced&limit=0&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=CONFIRMED)
+Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?quicksearch=smeserver-manager-jsquery)
 
 ## Description
 
