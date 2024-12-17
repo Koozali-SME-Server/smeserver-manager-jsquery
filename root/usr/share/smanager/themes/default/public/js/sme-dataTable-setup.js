@@ -11,10 +11,15 @@ $(window).on('pageshow', function(){
 			"processing":'" style="color: rgba(42, 43, 43, 1)">Loading... ',
 			"error": function (xhr, error, thrown) {alert("Error occurred while loading data. Please try again.");}
 		},
-		"dom": '<"top"lBf<"clear">>rt<"bottom"ip<"clear">>',
 		"buttons": ['copy', 'csv', 'excel', 'pdf', 'print'],
 		"headerCallback": function( thead, data, start, end, display ) {
 			setup_table_row_buttons();
+		},
+		"layout": {
+			"topStart": 'buttons',
+			"topEnd": 'search',
+			"bottomStart": 'pageLength',
+			"bottomEnd": 'paging'
 		}
 	});
 	
