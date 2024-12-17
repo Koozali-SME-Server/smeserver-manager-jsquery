@@ -42,8 +42,8 @@ safe_symlink('/usr/share/javascript/dataTables.buttons.min.js','root/usr/share/s
 safe_symlink('/usr/share/javascript/datatables.min.css','root/usr/share/smanager/themes/default/public/js/datatables.min.css');
 safe_symlink('/usr/share/javascript/datatables.min.js','root/usr/share/smanager/themes/default/public/js/datatables.min.js');
 safe_symlink('/usr/share/javascript/jquery-ui/images','root/usr/share/smanager/themes/default/public/js/images');
-safe_symlink('/usr/share/javascript/jquery/latest/jquery.min.js','root/usr/share/smanager/themes/default/public/js/jquery.min.js');
-safe_symlink('/usr/share/javascript/jquery/latest/jquery.min.map','root/usr/share/smanager/themes/default/public/js/jquery.min.map');
+safe_symlink('/usr/share/javascript/jquery/jquery.min.js','root/usr/share/smanager/themes/default/public/js/jquery.min.js');
+safe_symlink('/usr/share/javascript/jquery/jquery.min.map','root/usr/share/smanager/themes/default/public/js/jquery.min.map');
 safe_symlink('/usr/share/javascript/jquery-ui/jquery-ui.min.css','root/usr/share/smanager/themes/default/public/js/jquery-ui.min.css');
 safe_symlink('/usr/share/javascript/jquery-ui/jquery-ui.min.js','root/usr/share/smanager/themes/default/public/js/jquery-ui.min.js');
 safe_symlink('/usr/share/javascript/jszip/jszip.min.js','root/usr/share/smanager/themes/default/public/js/jszip.min.js');
