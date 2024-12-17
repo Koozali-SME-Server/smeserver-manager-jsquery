@@ -1,6 +1,6 @@
 %define name smeserver-manager-jsquery
 %define version 11.0.0
-%define release 8
+%define release 9
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
 Version: %{version}
@@ -22,6 +22,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Tue Dec 17 2024 Brian Read <brianr@koozali.org> 11.0.0-9.sme
+- fix up links in createlinks for movewd jquery files [SME: 12828]
+
 * Tue Dec 17 2024 Brian Read <brianr@koozali.org> 11.0.0-8.sme
 - Update to latest version of all js componenents inc 3.7.1 jquery [SME:12828]
 
