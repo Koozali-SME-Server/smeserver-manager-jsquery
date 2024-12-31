@@ -48,6 +48,7 @@ safe_symlink('/usr/share/javascript/jquery-ui/jquery-ui.min.css','root/usr/share
 safe_symlink('/usr/share/javascript/jquery-ui/jquery-ui.min.js','root/usr/share/smanager/themes/default/public/js/jquery-ui.min.js');
 safe_symlink('/usr/share/javascript/jszip/jszip.min.js','root/usr/share/smanager/themes/default/public/js/jszip.min.js');
 safe_symlink('/usr/share/javascript/pdfmake/pdfmake.min.js','root/usr/share/smanager/themes/default/public/js/pdfmake.min.js');
+safe_symlink('/usr/share/javascript/pdfmake/pdfmake.min.js.map','root/usr/share/smanager/themes/default/public/js/pdfmake.min.js.map');
 #safe_symlink('/usr/share/javascript/sme-dataTable-setup.js','root/usr/share/smanager/themes/default/public/js/sme-DataTable-setup.js');
 safe_symlink('/usr/share/javascript/pdfmake/vfs_fonts.js','root/usr/share/smanager/themes/default/public/js/vfs_fonts.js');
 
