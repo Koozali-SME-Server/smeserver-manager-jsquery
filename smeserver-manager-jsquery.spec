@@ -1,6 +1,6 @@
 %define name smeserver-manager-jsquery
 %define version 11.0.0
-%define release 10
+%define release 11
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
 Version: %{version}
@@ -22,6 +22,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Thu Oct 23 2025 Brian Read <brianr@koozali.org> 11.0.0-11.sme
+- Update jquery datatable to 2.3.4 [SME: 13253]
+
 * Mon Dec 30 2024 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-10.sme
 -  add pdfmake.min.js.map 0.1.53  [SME: 12842]
 
