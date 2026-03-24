@@ -3,6 +3,7 @@
 $(window).on('pageshow', function(){ 
    //alert('page show'); 
 	$('.TableSort').DataTable({
+		"autoWidth": false,
 		"stateSave": true,
 		"retrieve": true,
 		"responsive":true,

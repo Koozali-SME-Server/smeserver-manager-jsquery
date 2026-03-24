@@ -1,6 +1,6 @@
 %define name smeserver-manager-jsquery
 %define version 11.0.0
-%define release 11
+%define release 12
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
 Version: %{version}
@@ -22,6 +22,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Tue Mar 24 2026 Brian Read <brianr@koozali.org> 11.0.0-12.sme
+- Set jquery datatable autoWidth to false to prevent inline styles [SME: 6278]
+
 * Thu Oct 23 2025 Brian Read <brianr@koozali.org> 11.0.0-11.sme
 - Update jquery datatable to 2.3.4 [SME: 13253]
 
