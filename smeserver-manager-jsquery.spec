@@ -1,6 +1,6 @@
 %define name smeserver-manager-jsquery
 %define version 11.0.0
-%define release 12
+%define release 13
 Summary: Jsquery and associated plugins plus server-manager (2) specific overrides.
 Name: %{name}
 Version: %{version}
@@ -22,6 +22,9 @@ AutoReqProv: no
 Jsquery and associated plugins plus server-manager (2) specific overrides.
 
 %changelog
+* Mon Apr 20 2026 Brian Read <brianr@koozali.org> 11.0.0-13.sme
+- Delete letsencrypt.css incorporated by accident [SME: 13503]
+
 * Tue Mar 24 2026 Brian Read <brianr@koozali.org> 11.0.0-12.sme
 - Set jquery datatable autoWidth to false to prevent inline styles [SME: 6278]
 
